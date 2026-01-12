@@ -4,10 +4,10 @@
 **Submission Date**: January 12, 2026
 
 ## 👥 Group Members
-1.  [Name 1] - ID: [ID]
-2.  [Name 2] - ID: [ID]
-3.  [Name 3] - ID: [ID]
-4.  [Name 4] - ID: [ID]
+1.  [Ali mohamed Abdi1] - ID: [ID 23129180]
+2.  [Abdifitah Abdulle isse 2] - ID: [ID 22129024]
+3.  [Ahmed hashi gelle 3] - ID: [ID 24129196]
+
 
 ## 📘 Project Description
 Dugsiga Manager is a comprehensive web application designed to streamline school administration. It allows schools to manage students, attendance, fees, and users through a modern, secure, and responsive dashboard.
@@ -33,3 +33,4 @@ Dugsiga Manager is a comprehensive web application designed to streamline school
 2.  Configure `config/db.php` if necessary.
 3.  Access the project via `localhost/dugsi manegment`.
 4.  **Login**: `admin` / `admin123`
+
